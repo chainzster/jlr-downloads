@@ -1,6 +1,6 @@
 # JLR downloads
 
-JLR is a fan-made mod for *Jonah Lomu Rugby* (1997). This is where its downloads are kept. There's no source code here.
+JLR is a fan-made mod for *Jonah Lomu Rugby* (1997). This is where its downloads are kept. None of JLR's source code is here.
 
 - **Download and install it:** [jlr.nz](https://jlr.nz)
 - **Get help:** [jlr.nz/support.html](https://jlr.nz/support.html) or [chris@jlr.nz](mailto:chris@jlr.nz)
